@@ -1,0 +1,84 @@
+# Python: bytecode y cachés
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+
+# Entornos virtuales y paquetes locales
+.venv/
+venv/
+env/
+ENV/
+.python-version.local
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Compilaciones y empaquetado generado
+build/
+dist/
+release/
+releases/
+*.spec~
+*.manifest
+*.msi
+*.msix
+*.appx
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Registros, diagnósticos y archivos temporales
+*.log
+logs/
+registros/
+crashdumps/
+*.tmp
+*.temp
+*.part
+*.partial
+~$*
+
+# Credenciales y secretos: conserva una plantilla de ejemplo
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# Datos creados por el usuario: no subir grabaciones, exportaciones o cachés
+cache/
+temp/
+tmp/
+exports/
+exportaciones/
+output/
+outputs/
+salidas/
+recordings/
+grabaciones/
+proyectos_usuario/
+*.ctsp
+
+# Paquetes y herramientas descargados manualmente para pruebas
+# No se ignora la carpeta tools/ ni app/resources/: pueden contener dependencias
+# y recursos necesarios para que la aplicación funcione.
